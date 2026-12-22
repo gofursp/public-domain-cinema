@@ -18,7 +18,7 @@ const manifest = {
   idPrefixes: ['pd:'],
   behaviorHints: { configurable: true, configurationRequired: false },
   config: [
-    { key: 'supporterKey', type: 'text', title: 'Supporter key — get one at ko-fi.com/gofur (optional, unlocks full search)' },
+    { key: 'supporterKey', type: 'text', title: 'Supporter key — get one at ko-fi.com/s/1028644b54 (optional, unlocks full search)' },
   ],
 };
 
